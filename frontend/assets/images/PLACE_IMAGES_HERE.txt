@@ -1,0 +1,4 @@
+Place real images in this folder:
+- og-cover.jpg      (1200x630 social preview image, referenced in <head> meta tags)
+- profile.jpg       (optional - swap into the hero portrait frame if desired)
+- project screenshots (optional - swap into .project-card__screen blocks in index.html)

@@ -1,0 +1,4 @@
+Place the real resume PDF in this folder, named:
+Anshika_Agarwal_Resume.pdf
+
+The Hero section's "Download Resume" button links to this exact path.

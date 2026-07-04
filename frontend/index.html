@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Anshika Agarwal — AI/ML Engineer &amp; Data Scientist</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Anshika Agarwal — AI/ML Engineer, Data Analyst and Software Developer. B.Tech CSE (AI/ML) student building intelligent systems, predictive models and LLM applications." />
+  <meta name="keywords" content="Anshika Agarwal, AI ML Engineer, Data Scientist, Data Analyst, Machine Learning, LLM, Python Developer, Portfolio, Software Engineer" />
+  <meta name="author" content="Anshika Agarwal" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://anshikaagarwal.dev/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Anshika Agarwal — AI/ML Engineer & Data Scientist" />
+  <meta property="og:description" content="Building intelligent systems at the intersection of machine learning, data and software engineering." />
+  <meta property="og:image" content="assets/images/og-cover.jpg" />
+  <meta property="og:url" content="https://anshikaagarwal.dev/" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Anshika Agarwal — AI/ML Engineer & Data Scientist" />
+  <meta name="twitter:description" content="Building intelligent systems at the intersection of machine learning, data and software engineering." />
+  <meta name="twitter:image" content="assets/images/og-cover.jpg" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Anshika Agarwal",
+    "jobTitle": "AI/ML Engineer & Data Scientist",
+    "alumniOf": "Siksha 'O' Anusandhan University",
+    "url": "https://anshikaagarwal.dev/",
+    "sameAs": [
+      "https://github.com/anshikaagarwal",
+      "https://linkedin.com/in/anshikaagarwal",
+      "https://twitter.com/anshikaagarwal"
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%2309090f%22/><circle cx=%2250%22 cy=%2250%22 r=%2210%22 fill=%22%2300d9ff%22/></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="dark">
+
+  <!-- ============ PAGE LOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark">
+      <span class="loader__bracket">&lt;</span>
+      <span class="loader__name">AA</span>
+      <span class="loader__bracket">/&gt;</span>
+    </div>
+    <div class="loader__bar"><span class="loader__bar-fill"></span></div>
+    <div class="loader__status">compiling experience<span class="loader__dots">...</span></div>
+  </div>
+
+  <!-- ============ CURSOR ============ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ============ SCROLL PROGRESS ============ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" data-cursor-hover>
+        <span class="nav__logo-bracket">&lt;</span>Anshika<span class="nav__logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#about" data-cursor-hover>About</a>
+        <a href="#skills" data-cursor-hover>Skills</a>
+        <a href="#projects" data-cursor-hover>Projects</a>
+        <a href="#experience" data-cursor-hover>Experience</a>
+        <a href="#achievements" data-cursor-hover>Achievements</a>
+        <a href="#github" data-cursor-hover>GitHub</a>
+        <a href="#contact" data-cursor-hover>Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" data-cursor-hover>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--ghost btn--small" data-cursor-hover>Hire Me</a>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" data-cursor-hover>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__gradient" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow"><span class="status-dot"></span> Open to Summer/SDE &amp; AI-ML Internships · 2026</p>
+
+        <h1 class="hero__name">
+          <span class="hero__name-line">Anshika</span>
+          <span class="hero__name-line hero__name-line--accent">Agarwal</span>
+        </h1>
+
+        <div class="hero__role">
+          <span class="hero__role-prefix">I build with</span>
+          <span class="hero__role-typed" id="typedRole"></span><span class="hero__caret">|</span>
+        </div>
+
+        <p class="hero__desc">
+          B.Tech CSE (AI &amp; ML) student at Siksha 'O' Anusandhan University, turning messy data
+          into models, products and decisions — from loan-risk classifiers to LLM-powered tools.
+        </p>
+
+        <div class="hero__cta">
+          <a href="assets/resume/Anshika_Agarwal_Resume.pdf" download class="btn btn--primary" data-cursor-hover>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn--outline" data-cursor-hover>Hire Me</a>
+        </div>
+
+        <div class="hero__social">
+          <a href="https://github.com/anshikaagarwal" target="_blank" rel="noopener" aria-label="GitHub" data-cursor-hover>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.74 0 0 .84-.28 2.75 1.05a9.34 9.34 0 015 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.43.2 2.48.1 2.74.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.95.68 1.92 0 1.39-.01 2.51-.01 2.85 0 .27.18.6.69.49A10.26 10.26 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/anshikaagarwal" target="_blank" rel="noopener" aria-label="LinkedIn" data-cursor-hover>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 11-4-.01 2 2 0 014 .01zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-3.96 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.68-2.91V8.48z"/></svg>
+          </a>
+          <a href="https://twitter.com/anshikaagarwal" target="_blank" rel="noopener" aria-label="Twitter / X" data-cursor-hover>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.6L4.4 22H1.3l8.1-9.3L1 2h7.1l4.9 6.1L18.9 2zm-1.2 18h1.9L7.4 4H5.4l12.3 16z"/></svg>
+          </a>
+          <a href="mailto:anshika.agarwal@example.com" aria-label="Email" data-cursor-hover>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+
+      <div class="hero__portrait" aria-hidden="true">
+        <div class="hero__portrait-ring"></div>
+        <div class="hero__portrait-frame">AA</div>
+        <div class="hero__portrait-tag">// CSE · AI/ML</div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE STRIP ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Machine Learning</span><span>·</span><span>Data Analytics</span><span>·</span>
+        <span>Large Language Models</span><span>·</span><span>Predictive Modeling</span><span>·</span>
+        <span>Python</span><span>·</span><span>Power BI</span><span>·</span><span>MongoDB</span><span>·</span>
+        <span>Machine Learning</span><span>·</span><span>Data Analytics</span><span>·</span>
+        <span>Large Language Models</span><span>·</span><span>Predictive Modeling</span><span>·</span>
+        <span>Python</span><span>·</span><span>Power BI</span><span>·</span><span>MongoDB</span><span>·</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="section__head">
+        <p class="eyebrow">// 01 — about</p>
+        <h2 class="section__title">From lecture hall to <span class="text-accent">production models.</span></h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            I'm a Computer Science Engineering student specializing in Artificial Intelligence
+            and Machine Learning at Siksha 'O' Anusandhan University, Bhubaneswar. My work sits
+            at the intersection of <strong>data science, machine learning and software engineering</strong> —
+            I like problems that start as a spreadsheet and end as a deployed system.
+          </p>
+          <p>
+            Outside of coursework, I build end-to-end projects: cleaning real-world datasets,
+            training and evaluating models, and shipping the interfaces around them. I'm equally
+            comfortable in a Jupyter notebook, a SQL console, or a React component.
+          </p>
+          <p>
+            <strong>Where I'm headed:</strong> a data-driven engineering role where I can ship
+            ML systems that hold up in production — then grow into a data scientist who owns the
+            full pipeline from raw data to business decision.
+          </p>
+
+          <div class="about__interests">
+            <span class="chip">Predictive Modeling</span>
+            <span class="chip">LLM Applications</span>
+            <span class="chip">Data Storytelling</span>
+            <span class="chip">Applied Cryptography</span>
+            <span class="chip">Team Leadership</span>
+          </div>
+        </div>
+
+        <div class="about__timeline">
+          <div class="timeline-item">
+            <div class="timeline-item__dot"></div>
+            <div class="timeline-item__body">
+              <span class="timeline-item__date">2023 — 2027</span>
+              <h3>B.Tech, Computer Science (AI &amp; ML)</h3>
+              <p>Siksha 'O' Anusandhan University, Bhubaneswar — coursework in machine learning, data structures, DBMS and statistics.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-item__dot"></div>
+            <div class="timeline-item__body">
+              <span class="timeline-item__date">Ongoing</span>
+              <h3>Independent ML &amp; Data Projects</h3>
+              <p>Built and shipped 4+ projects spanning predictive modeling, generative AI tooling, web development and cryptography.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-item__dot"></div>
+            <div class="timeline-item__body">
+              <span class="timeline-item__date">Goal — 2027</span>
+              <h3>Data Scientist / ML Engineer</h3>
+              <p>Targeting roles at consulting and product companies where analytics and engineering meet — Deloitte, PwC, EY, KPMG, and product-led tech teams.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__traits">
+        <div class="trait-card">
+          <h4>Leadership</h4>
+          <p>Led project teams through scope, delegation and delivery — comfortable owning a roadmap, not just a ticket.</p>
+        </div>
+        <div class="trait-card">
+          <h4>Teamwork</h4>
+          <p>Worked across hackathon and classroom teams, pairing on code reviews and splitting ambiguous problems cleanly.</p>
+        </div>
+        <div class="trait-card">
+          <h4>Communication</h4>
+          <p>Translates model output into plain-language insight — dashboards and decks that non-technical stakeholders actually use.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills">
+      <div class="section__head">
+        <p class="eyebrow">// 02 — skills</p>
+        <h2 class="section__title">A stack built for <span class="text-accent">the full pipeline.</span></h2>
+      </div>
+
+      <div class="skills__grid" id="skillsGrid">
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-card__head">
+            <span class="skill-card__icon">{ }</span>
+            <h3>Programming</h3>
+          </div>
+          <ul class="skill-bars">
+            <li><span>Python</span><div class="bar"><i style="--w:92%"></i></div></li>
+            <li><span>C++</span><div class="bar"><i style="--w:78%"></i></div></li>
+            <li><span>Java</span><div class="bar"><i style="--w:70%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-card__head">
+            <span class="skill-card__icon">∑</span>
+            <h3>Data Science</h3>
+          </div>
+          <ul class="skill-bars">
+            <li><span>Pandas / NumPy</span><div class="bar"><i style="--w:90%"></i></div></li>
+            <li><span>Scikit-Learn</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>Data Cleaning &amp; EDA</span><div class="bar"><i style="--w:88%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-card__head">
+            <span class="skill-card__icon">◎</span>
+            <h3>Machine Learning</h3>
+          </div>
+          <ul class="skill-bars">
+            <li><span>Regression &amp; Classification</span><div class="bar"><i style="--w:86%"></i></div></li>
+            <li><span>Feature Engineering</span><div class="bar"><i style="--w:80%"></i></div></li>
+            <li><span>Model Evaluation</span><div class="bar"><i style="--w:83%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-card__head">
+            <span class="skill-card__icon">▤</span>
+            <h3>Data Visualization</h3>
+          </div>
+          <ul class="skill-bars">
+            <li><span>Power BI</span><div class="bar"><i style="--w:84%"></i></div></li>
+            <li><span>Tableau</span><div class="bar"><i style="--w:75%"></i></div></li>
+            <li><span>Excel</span><div class="bar"><i style="--w:88%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-card__head">
+            <span class="skill-card__icon">◫</span>
+            <h3>Databases</h3>
+          </div>
+          <ul class="skill-bars">
+            <li><span>SQL</span><div class="bar"><i style="--w:85%"></i></div></li>
+            <li><span>MySQL</span><div class="bar"><i style="--w:80%"></i></div></li>
+            <li><span>MongoDB</span><div class="bar"><i style="--w:78%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card" data-tilt>
+          <div class="skill-card__head">
+            <span class="skill-card__icon">◭</span>
+            <h3>Web Development</h3>
+          </div>
+          <ul class="skill-bars">
+            <li><span>HTML / CSS / JS</span><div class="bar"><i style="--w:90%"></i></div></li>
+            <li><span>Node.js / Express</span><div class="bar"><i style="--w:76%"></i></div></li>
+            <li><span>REST APIs</span><div class="bar"><i style="--w:79%"></i></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section projects" id="projects">
+      <div class="section__head">
+        <p class="eyebrow">// 03 — projects</p>
+        <h2 class="section__title">Things I've <span class="text-accent">shipped.</span></h2>
+      </div>
+
+      <div class="projects__filters" id="projectFilters">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="ai">Generative AI</button>
+        <button class="filter-btn" data-filter="security">Security</button>
+      </div>
+
+      <div class="projects__grid" id="projectsGrid">
+        <!-- Projects will be loaded dynamically from the backend -->
+        <div class="projects-loader" id="projectsLoader" style="grid-column: 1 / -1; text-align: center; padding: 3rem 1rem;">
+          <div class="projects-loader__spinner" style="width: 40px; height: 40px; border: 3px solid rgba(0,217,255,0.1); border-radius: 50%; border-top-color: #00d9ff; animation: spin 1s linear infinite; margin: 0 auto 1rem;"></div>
+          <p style="color: var(--color-text-muted); font-family: var(--font-mono); font-size: 0.85rem;">loading dynamic projects...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AI SHOWCASE ============ -->
+    <section class="section ai-showcase" id="ai-showcase">
+      <div class="section__head">
+        <p class="eyebrow">// 04 — ai showcase</p>
+        <h2 class="section__title">How a model goes from <span class="text-accent">data to decision.</span></h2>
+      </div>
+
+      <div class="ai-flow" id="aiFlow">
+        <div class="ai-flow__step" data-step="1">
+          <span class="ai-flow__num">01</span>
+          <h4>Ingest &amp; Clean</h4>
+          <p>Raw, messy data → handled nulls, outliers and type mismatches with Pandas.</p>
+        </div>
+        <div class="ai-flow__connector"></div>
+        <div class="ai-flow__step" data-step="2">
+          <span class="ai-flow__num">02</span>
+          <h4>Explore</h4>
+          <p>EDA surfaces correlations and signal — visualized with Matplotlib / Power BI.</p>
+        </div>
+        <div class="ai-flow__connector"></div>
+        <div class="ai-flow__step" data-step="3">
+          <span class="ai-flow__num">03</span>
+          <h4>Engineer Features</h4>
+          <p>Encoding, scaling and selection turn raw columns into model-ready signal.</p>
+        </div>
+        <div class="ai-flow__connector"></div>
+        <div class="ai-flow__step" data-step="4">
+          <span class="ai-flow__num">04</span>
+          <h4>Train &amp; Evaluate</h4>
+          <p>Scikit-Learn models tuned and validated against precision, recall and ROC-AUC.</p>
+        </div>
+        <div class="ai-flow__connector"></div>
+        <div class="ai-flow__step" data-step="5">
+          <span class="ai-flow__num">05</span>
+          <h4>Ship</h4>
+          <p>Wrapped in an API or interface — a decision a human or system can act on.</p>
+        </div>
+      </div>
+
+      <div class="ai-showcase__cards">
+        <div class="ai-mini-card">
+          <span class="ai-mini-card__label">Classification</span>
+          <p>Loan default risk scoring with Random Forest — interpretable feature importances for stakeholders.</p>
+        </div>
+        <div class="ai-mini-card">
+          <span class="ai-mini-card__label">Generative AI</span>
+          <p>Prompt-engineered LLM chains generating and scoring mock interview responses in real time.</p>
+        </div>
+        <div class="ai-mini-card">
+          <span class="ai-mini-card__label">Data Workflows</span>
+          <p>Reproducible EDA → feature engineering → modeling pipelines built for handoff, not one-off notebooks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section experience" id="experience">
+      <div class="section__head">
+        <p class="eyebrow">// 05 — experience</p>
+        <h2 class="section__title">Where I've <span class="text-accent">put in the work.</span></h2>
+      </div>
+
+      <div class="exp-timeline" id="expTimeline">
+        <div class="exp-item">
+          <div class="exp-item__marker"></div>
+          <div class="exp-item__card">
+            <span class="exp-item__date">2025 — Present</span>
+            <h3>Data Science &amp; ML Project Track</h3>
+            <p class="exp-item__org">Independent / Academic Projects</p>
+            <p>Designed and shipped end-to-end ML projects — from data acquisition through deployment-ready evaluation — across credit risk, security and generative AI domains.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-item__marker"></div>
+          <div class="exp-item__card">
+            <span class="exp-item__date">2024 — 2025</span>
+            <h3>Web Development Practice</h3>
+            <p class="exp-item__org">Coursework &amp; Self-Initiated Builds</p>
+            <p>Built full front-to-back web applications, including an e-commerce storefront and a Node/Express + MongoDB contact pipeline for this very site.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-item__marker"></div>
+          <div class="exp-item__card">
+            <span class="exp-item__date">2023 — Present</span>
+            <h3>B.Tech CSE (AI &amp; ML)</h3>
+            <p class="exp-item__org">Siksha 'O' Anusandhan University</p>
+            <p>Core coursework in algorithms, statistics, database systems and machine learning, applied through lab projects and team coursework.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section achievements" id="achievements">
+      <div class="section__head">
+        <p class="eyebrow">// 06 — achievements</p>
+        <h2 class="section__title">Proof of <span class="text-accent">work.</span></h2>
+      </div>
+
+      <div class="achievements__grid">
+        <div class="ach-card">
+          <span class="ach-card__icon">🎓</span>
+          <h4>Certifications</h4>
+          <ul>
+            <li>Machine Learning — Coursera (Andrew Ng)</li>
+            <li>Python for Data Science — IBM</li>
+            <li>SQL for Data Analysis — DataCamp</li>
+          </ul>
+        </div>
+        <div class="ach-card">
+          <span class="ach-card__icon">⚡</span>
+          <h4>Hackathons</h4>
+          <ul>
+            <li>Finalist — Smart India Hackathon (Internal Round)</li>
+            <li>Top 10 — University AI/ML Hack Sprint</li>
+          </ul>
+        </div>
+        <div class="ach-card">
+          <span class="ach-card__icon">🏆</span>
+          <h4>Academic</h4>
+          <ul>
+            <li>Consistent academic distinction across semesters</li>
+            <li>Department recognition for project work in ML</li>
+          </ul>
+        </div>
+        <div class="ach-card">
+          <span class="ach-card__icon">🤝</span>
+          <h4>Leadership</h4>
+          <ul>
+            <li>Core team member, university tech club</li>
+            <li>Led a 4-member team through a semester-long ML project</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GITHUB ANALYTICS ============ -->
+    <section class="section github" id="github">
+      <div class="section__head">
+        <p class="eyebrow">// 07 — github</p>
+        <h2 class="section__title">Commit <span class="text-accent">history.</span></h2>
+      </div>
+
+      <div class="github__grid">
+        <img class="github__card" loading="lazy" alt="Anshika Agarwal's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=anshikaagarwal&show_icons=true&theme=transparent&hide_border=true&title_color=00d9ff&icon_color=7c5cff&text_color=9aa3b2" />
+        <img class="github__card" loading="lazy" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshikaagarwal&layout=compact&theme=transparent&hide_border=true&title_color=00d9ff&text_color=9aa3b2" />
+        <img class="github__card github__card--wide" loading="lazy" alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=anshikaagarwal&theme=transparent&hide_border=true&ring=00d9ff&fire=7c5cff&currStreakLabel=00d9ff" />
+      </div>
+      <p class="github__note">Live stats pulled from GitHub — replace <code>anshikaagarwal</code> with the real handle to activate.</p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="section__head">
+        <p class="eyebrow">// 08 — contact</p>
+        <h2 class="section__title">Let's build something <span class="text-accent">worth shipping.</span></h2>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p>Open to AI/ML, data analyst and software development internships and full-time roles starting 2026. I reply within 24–48 hours.</p>
+          <ul class="contact__list">
+            <li><span>Email</span><a href="mailto:anshika.agarwal@example.com">anshika.agarwal@example.com</a></li>
+            <li><span>Location</span><a>Bhubaneswar, Odisha, India</a></li>
+            <li><span>GitHub</span><a href="https://github.com/anshikaagarwal-tech" target="_blank" rel="noopener">github.com/anshikaagarwal</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/anshika-agarwal-6a1a2a2b7/" target="_blank" rel="noopener">linkedin.com/in/anshikaagarwal</a></li>
+          </ul>
+        </div>
+
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required minlength="2" />
+              <span class="form-error" data-error-for="name"></span>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+              <span class="form-error" data-error-for="email"></span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required minlength="3" />
+            <span class="form-error" data-error-for="subject"></span>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <span class="form-error" data-error-for="message"></span>
+          </div>
+
+          <!-- honeypot -->
+          <input type="text" name="company_website" class="hp-field" tabindex="-1" autocomplete="off" />
+
+          <button type="submit" class="btn btn--primary btn--block" id="contactSubmit" data-cursor-hover>
+            <span class="btn__label">Send Message</span>
+            <span class="btn__spinner" aria-hidden="true"></span>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#top" class="footer__back" data-cursor-hover>Back to top ↑</a>
+      <p>Designed &amp; built by Anshika Agarwal — © <span id="year"></span></p>
+      <div class="footer__social">
+        <a href="https://github.com/anshikaagarwal" target="_blank" rel="noopener" data-cursor-hover>GitHub</a>
+        <a href="https://linkedin.com/in/anshikaagarwal" target="_blank" rel="noopener" data-cursor-hover>LinkedIn</a>
+        <a href="mailto:anshika.agarwal@example.com" data-cursor-hover>Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

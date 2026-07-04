@@ -1,0 +1,16 @@
+{
+  "name": "anshika-portfolio-root",
+  "version": "1.0.0",
+  "description": "Root orchestration for Anshika Agarwal's portfolio",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend",
+    "dev:backend": "npm start --prefix backend",
+    "dev:frontend": "npx serve frontend -l 3000",
+    "dev": "concurrently --kill-others \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "serve": "^14.2.3"
+  }
+}
